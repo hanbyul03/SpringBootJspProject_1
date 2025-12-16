@@ -1,4 +1,4 @@
-package com.example.web;
+package com.sist.web;
 
 import org.springframework.boot.builder.SpringApplicationBuilder;
 import org.springframework.boot.web.servlet.support.SpringBootServletInitializer;
